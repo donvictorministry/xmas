@@ -19,7 +19,7 @@ button{cursor:pointer;border:0;background:none;padding:0}
 .dvSubT{font-size:1.2rem;font-weight:800;line-height:1.2}
 .dvSubD{font-size:1rem;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dvJoinBar{padding:10px 14px;background:var(--bg);border-bottom:1px solid var(--line)}
-.dvSup{width:100%;min-height:60px;white-space:nowrap;padding:0 18px;border-radius:999px;background:var(--dvAcc);color:#fff;font-weight:900;font-size:1.15rem;display:flex;align-items:center;justify-content:center;gap:10px;animation:dvPulse 1.7s ease-out infinite}
+.dvSup{width:100%;min-height:60px;white-space:nowrap;padding:0 18px;border-radius:999px;background:var(--dvAcc);color:#fff;font-weight:900;font-size:1rem;display:flex;align-items:center;justify-content:center;gap:10px;animation:dvPulse 1.7s ease-out infinite}
 .dvSup .dvI{width:24px;height:24px;fill:currentColor}
 @keyframes dvPulse{0%{box-shadow:0 0 0 0 var(--dvAcc);transform:scale(1)}50%{transform:scale(1.025)}70%{box-shadow:0 0 0 18px transparent}100%{box-shadow:0 0 0 0 transparent;transform:scale(1)}}
 .dvMain{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;-webkit-overflow-scrolling:touch}
